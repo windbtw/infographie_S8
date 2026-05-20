@@ -44,21 +44,24 @@ Material room_material = {
 
 Material cube_material = {
     // ambient
-    {.7f, .7f, .7f, 1.f},
+    {.0f, .1f, .0f, 1.f},
     // diffuse
-    {.0f, .0f, .0f, 1.f},
+    {.0f, .7f, .0f, 1.f},
     // specular
-    };
+    {.4f, .4f, .4f, 1.f},
+    // shininess
+    30.f
+};
 
 Material sphere_material = {
     // ambient
-    {.2f, .2f, .2f, 1.f},
+    {.1f, .0f, .0f, 1.f},
     // diffuse
-    {.0f, .0f, .0f, 1.f},
+    {.8f, .0f, .0f, 1.f},
     // specular
-    {.8f, .8f, .8f, 1.f},
+    {.9f, .9f, .9f, 1.f},
     // shininess
-    25.f
+    50.f
 };
 
 Light light_properties = {
@@ -168,8 +171,7 @@ void place_light(Light& light)
     glBegin(GL_POINTS);
         glVertex3fv(light.position);
     glEnd();
-    glEnable(GL_LIGHTING);      // on réactive l'éclairage
-
+    glPointSize(1.f);
     glEnable(GL_LIGHTING);
     glEnable(GL_LIGHT0);
 }
@@ -231,83 +233,35 @@ void init () {
 */
 void display(double aspect_ratio)
 {
-    //**********************************
-    // set the ambient light in the scene using set_ambient_light
-    // with the color defined by ambient_color
-    //**********************************
-
-
     glPushMatrix();
-        // define the projection transformation
         glMatrixMode(GL_PROJECTION);
         glLoadIdentity();
         gluPerspective(60, aspect_ratio, 1, 60);
 
         glPushMatrix();
-
             glMatrixMode(GL_MODELVIEW);
-
             glLoadIdentity();
 
-            // Lumière ambiante
             set_ambient_light(ambient_color);
-
-            //place the camera
             place_camera();
-
-            
-            // Placer la source lumineuse (AVANT de dessiner les objets)
             place_light(light_properties);
 
-            // Matériau de la room (remplace glColor)
             define_material(room_material);
             place_background();
 
-            // Sphère
-            define_material(sphere_material);
-            glutSolidSphere(1., 24, 12);
-
-            // Cube
-            define_material(cube_material);
-            glutSolidCube(2.0);
-
-
-            glColor3f (1.f, 1.f, 1.f);
-
-
-
-            place_background();
-
-            // the 2 objects
             // red shining sphere
-            glPushMatrix ();
-                glTranslatef (-2.f, 0.f, 0.f);
-
-                //**********************************
-                // define the material for the sphere (instead of color)
-                //**********************************
-                glColor3f (1.f, 0.f, 0.f);
-
-
-
+            glPushMatrix();
+                glTranslatef(-2.f, 0.f, 0.f);
+                define_material(sphere_material);
                 glutSolidSphere(1., 24, 12);
-
             glPopMatrix();
 
             // green cube
             glPushMatrix();
                 glTranslatef(2.f, 0.f, 0.f);
-
-                //**********************************
-                // define the material for the cube (instead of color)
-                //**********************************
-                glColor3f (0.f, 1.f, 0.f);
-
-
-
+                define_material(cube_material);
                 glutSolidCube(2.0);
-
-            glPopMatrix ();
+            glPopMatrix();
 
         glPopMatrix();
     glPopMatrix();
