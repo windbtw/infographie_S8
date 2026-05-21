@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\cocos\Desktop\infographie\infographie_S8\ogl_tp_robot-v2026.1.0-rc3\build\CMakeFiles\fcd092383348669b6d34b67c26f0ea3e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{81896CB1-5462-3F92-B35B-B5C53B76B6C3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

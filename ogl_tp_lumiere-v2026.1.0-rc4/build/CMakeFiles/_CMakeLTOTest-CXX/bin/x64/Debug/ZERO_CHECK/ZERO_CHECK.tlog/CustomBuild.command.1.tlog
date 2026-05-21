@@ -1,0 +1,10 @@
+^C:\USERS\COCOS\DESKTOP\INFOGRAPHIE\INFOGRAPHIE_S8\OGL_TP_LUMIERE-V2026.1.0-RC4\BUILD\CMAKEFILES\_CMAKELTOTEST-CXX\BIN\CMAKEFILES\811F0C2648BC362AF4E2F0718BC3D005\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_lumiere-v2026.1.0-rc4/build/CMakeFiles/_CMakeLTOTest-CXX/src -BC:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_lumiere-v2026.1.0-rc4/build/CMakeFiles/_CMakeLTOTest-CXX/bin --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_lumiere-v2026.1.0-rc4/build/CMakeFiles/_CMakeLTOTest-CXX/bin/lto-test.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

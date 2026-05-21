@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\cocos\Desktop\infographie\infographie_S8\Opengl\tp1ogl-v2026.1.0-rc3\helloteapot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\cocos\Desktop\infographie\infographie_S8\Opengl\tp1ogl-v2026.1.0-rc3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0AB3A1CA-3969-3E3A-BFCA-2F8EE0E5D671}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\cocos\Desktop\infographie\infographie_S8\ogl_tp_lumiere-v2026.1.0-rc4\build\CMakeFiles\19e99e93b2b8751260e00e211aa3b24c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4FF3DC99-BD8C-3516-BF8A-E98240652BF2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

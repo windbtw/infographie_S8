@@ -1,0 +1,6 @@
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/MeshModel.obj
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/core.obj
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/rendering.obj
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/geometry.obj
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/loop.obj
+C:/Users/cocos/Desktop/infographie/infographie_S8/ogl_tp_mesh-v2026.1.0-rc1/build/renderer.dir/Debug/objReader.obj
